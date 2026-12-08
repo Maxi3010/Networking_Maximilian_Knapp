@@ -1,5 +1,7 @@
 # Python HTTP Client and Server
 
+**English** · [Deutsch](README.de.md)
+
 An educational networking project that demonstrates how TCP, HTTP/1.1, TLS,
 and HTML link parsing work using only the Python standard library.
 
@@ -35,7 +37,8 @@ them.
 |-- tests/
 |   `-- test_networking.py
 |-- LICENSE
-`-- README.md
+|-- README.md              # Documentation (English)
+`-- README.de.md           # Documentation (German)
 ```
 
 ## Requirements
